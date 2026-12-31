@@ -18,10 +18,10 @@
   "dependencies": {
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
-    "wiblet": "file:wiblet.tgz"
+    "wiblet": "npm:@wibletworks/wiblet@^0.1.0"
   },
   "devDependencies": {
-    "@wiblet/admin": "file:wiblet-admin.tgz",
+    "@wiblet/admin": "npm:@wibletworks/admin@^0.1.0",
     "@types/node": "^24.0.0",
     "@types/react": "^19.3.4",
     "typescript": "^7.1.2"

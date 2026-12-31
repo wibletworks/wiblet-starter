@@ -4,9 +4,9 @@
 
 | What came with it | Licence |
 | --- | --- |
-| The files that you started from: everything but the two below | MIT |
-| `wiblet.tgz`, the framework. Parts of it end up in your live website | MIT |
-| `wiblet-admin.tgz`, the admin. It only runs on your computer, and nothing of it is in your website | [AGPL-3.0-only](https://www.gnu.org/licenses/agpl-3.0.html). The whole text and the source are inside it |
+| The files that you started from: everything in the folder | MIT |
+| `@wibletworks/wiblet`, the framework. Parts of it end up in your live website | MIT |
+| `@wibletworks/admin`, the admin. It only runs on your computer, and nothing of it is in your website | [AGPL-3.0-only](https://www.gnu.org/licenses/agpl-3.0.html). The whole text and the source are inside it |
 
 The packages that `npm install` gets have licences of their own.
 
