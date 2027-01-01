@@ -91,6 +91,14 @@ It’s built with Wiblet: React pages, whose words and pictures people edit in W
 - Do slow work in `context.later`, and nothing that others can see when `context.mode` is `test`.
 - Give people a tool that deletes what a plugin keeps about visitors.
 
+### When Wiblet itself is in the way
+
+- If Wiblet has a fault, or lacks something that the website or a plugin needs, open an issue at https://github.com/wibletworks/wiblet/issues. Don’t fix or patch Wiblet from the website, and don’t write a plugin to get round it.
+- Look for the same issue first, and add to that one if you know more. In a new one, say what you wanted to do, what you tried, what happened, and the versions of Wiblet and Node.
+- Everyone can read an issue, so leave out keys, private addresses, the website’s own code, and anything about a client or a person.
+- Never open an issue about a security problem. Report it in private, with “Report a vulnerability” at https://github.com/wibletworks/wiblet/security.
+- If you can’t open an issue, give the person you work for the text to post. Either way, tell them about it, and carry on with whatever doesn’t depend on it.
+
 ### Before you push
 
 - Run `npm run check` and `npm run build`, then look at what you changed in the admin as well as on the website.
